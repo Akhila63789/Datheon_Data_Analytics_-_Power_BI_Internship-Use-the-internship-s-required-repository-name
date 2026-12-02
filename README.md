@@ -1,0 +1,2 @@
+# Datheon_Data_Analytics_-_Power_BI_Internship-Use-the-internship-s-required-repository-name
+Exploratory Data Analysis (EDA) on Superstore Retail Sales using Python, Pandas, NumPy, Matplotlib, and Seaborn. This project focuses on data cleaning, missing-value analysis, customer purchase behaviour, monthly sales trends, category-wise revenue, and discount sensitivity to generate meaningful business insights.
